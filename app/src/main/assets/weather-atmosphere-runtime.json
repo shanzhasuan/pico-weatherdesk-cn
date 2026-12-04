@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "runtimeSceneKey": "Scenes/WeatherAtmosphere",
+  "manifestScopePath": "Root",
+  "rootCount": 2,
+  "topLevelNames": [
+    "WeatherAtmosphere",
+    "Materials"
+  ],
+  "paths": {
+    "sun": "WeatherAtmosphere/Sun",
+    "moon": "WeatherAtmosphere/Moon",
+    "cloudBase": "WeatherAtmosphere/Clouds/BaseCoverage",
+    "cloudStorm": "WeatherAtmosphere/Clouds/StormCoverage",
+    "clouds": "WeatherAtmosphere/Clouds",
+    "cloudMotion": "WeatherAtmosphere/Clouds/CloudsMotionCycle",
+    "rain": "WeatherAtmosphere/Rain",
+    "sky": "WeatherAtmosphere/sky",
+    "ground": "WeatherAtmosphere/Ground",
+    "sunCorona": "WeatherAtmosphere/Sun/SolarCorona"
+  },
+  "baseCloudNames": [
+    "WestBank",
+    "EastBank",
+    "NorthBank",
+    "SouthBank"
+  ],
+  "stormCloudNames": [
+    "HighWest",
+    "HighEast",
+    "HighNorth",
+    "HighSouth"
+  ],
+  "bundleSHA256": "78b2a0e8f060426971206d8ba29455e8b5f4e184d233bd013eb428848ed12861",
+  "sunAuthorPosition": [
+    -12,
+    14,
+    -28
+  ]
+}

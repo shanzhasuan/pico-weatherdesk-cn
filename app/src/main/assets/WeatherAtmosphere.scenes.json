@@ -1,0 +1,4398 @@
+{
+  "activeScenePath": "Sources/Scenes/WeatherAtmosphere.usda",
+  "detail": "full",
+  "scenes": [
+    {
+      "bundlePath": "Sources/Scenes/WeatherAtmosphere.usda",
+      "container": {
+        "appContainer": "Stage",
+        "bounded": false,
+        "contentHost": null,
+        "coordinateSystem": "right-handed, meters",
+        "editorType": "Stage",
+        "isDefault": false,
+        "showUISample": false,
+        "sizeDp": null,
+        "sizeMeters": null,
+        "source": "editor-viewport-container-settings",
+        "spaceRequirement": "FullSpace",
+        "unit": "DevicePoint",
+        "usageHint": "Use Stage for immersive unbounded 3D content."
+      },
+      "entities": [
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "WeatherAtmosphere",
+          "parentPath": "Root",
+          "path": "Root/WeatherAtmosphere",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Sun",
+          "parentPath": "Root/WeatherAtmosphere",
+          "path": "Root/WeatherAtmosphere/Sun",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "SolarDisc",
+          "parentPath": "Root/WeatherAtmosphere/Sun",
+          "path": "Root/WeatherAtmosphere/Sun/SolarDisc",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/SolarSpherePBR",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              -12,
+              14,
+              -28
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              8,
+              8,
+              8
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/WeatherAtmosphere/Sun/SolarDisc",
+          "path": "Root/WeatherAtmosphere/Sun/SolarDisc/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Sun/SolarDisc/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "SolarCorona",
+          "parentPath": "Root/WeatherAtmosphere/Sun",
+          "path": "Root/WeatherAtmosphere/Sun/SolarCorona",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/SolarCoronaUnlit",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              -12,
+              14,
+              -28.020000457763672
+            ],
+            "rotation": [
+              0.8125824332237244,
+              0.11229583621025085,
+              -0.16679921746253967,
+              0.5470626354217529
+            ],
+            "scale": [
+              110,
+              1,
+              110
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/WeatherAtmosphere/Sun/SolarCorona",
+          "path": "Root/WeatherAtmosphere/Sun/SolarCorona/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Sun/SolarCorona/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Clouds",
+          "parentPath": "Root/WeatherAtmosphere",
+          "path": "Root/WeatherAtmosphere/Clouds",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "BaseCoverage",
+          "parentPath": "Root/WeatherAtmosphere/Clouds",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "WestBank",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudVolumeSurface",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              -9,
+              10,
+              -17
+            ],
+            "rotation": [
+              0.5495250225067139,
+              0.5495252013206482,
+              0.44499680399894714,
+              0.44499680399894714
+            ],
+            "scale": [
+              6.753076553344727,
+              19.239055633544922,
+              17.499998092651367
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Materials",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank/Materials",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank/Materials",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "EastBank",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudVolumeSurface",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              9,
+              11,
+              -20
+            ],
+            "rotation": [
+              0.4353383779525757,
+              0.4353383779525757,
+              0.5572077035903931,
+              0.5572077631950378
+            ],
+            "scale": [
+              6.753076553344727,
+              21.643936157226562,
+              20
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Materials",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank/Materials",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank/Materials",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "NorthBank",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudVolumeSurface",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              15,
+              -28
+            ],
+            "rotation": [
+              0.5213338136672974,
+              0.5213337540626526,
+              0.4777144193649292,
+              0.4777144193649292
+            ],
+            "scale": [
+              6.753076553344727,
+              19.239057540893555,
+              30
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Materials",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank/Materials",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank/Materials",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "SouthBank",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudVolumeSurface",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              13,
+              18
+            ],
+            "rotation": [
+              0.4639037549495697,
+              0.4639037549495697,
+              0.5336602330207825,
+              0.533660352230072
+            ],
+            "scale": [
+              6.753076553344727,
+              21.643936157226562,
+              27.5
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Materials",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank/Materials",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank/Materials",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank",
+          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "StormCoverage",
+          "parentPath": "Root/WeatherAtmosphere/Clouds",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "HighWest",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudVolumeSurface",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              -22,
+              15,
+              -6
+            ],
+            "rotation": [
+              0.5609855055809021,
+              0.5609855651855469,
+              0.4304591417312622,
+              0.43045949935913086
+            ],
+            "scale": [
+              8.103692054748535,
+              28.858583450317383,
+              22.5
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Materials",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest/Materials",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest/Materials",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "HighEast",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudVolumeSurface",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              22,
+              17,
+              -8
+            ],
+            "rotation": [
+              0.4449966549873352,
+              0.44499677419662476,
+              0.5495252013206482,
+              0.5495252013206482
+            ],
+            "scale": [
+              8.103692054748535,
+              28.858583450317383,
+              22.5
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Materials",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast/Materials",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast/Materials",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "HighNorth",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudVolumeSurface",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              20,
+              -18
+            ],
+            "rotation": [
+              0.5295916795730591,
+              0.5295916199684143,
+              0.46854329109191895,
+              0.4685429632663727
+            ],
+            "scale": [
+              8.103692054748535,
+              28.858583450317383,
+              25
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Materials",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth/Materials",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth/Materials",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "HighSouth",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudVolumeSurface",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              20,
+              16
+            ],
+            "rotation": [
+              0.4777143895626068,
+              0.4777143895626068,
+              0.5213338136672974,
+              0.5213338732719421
+            ],
+            "scale": [
+              8.103692054748535,
+              28.858583450317383,
+              25
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Materials",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth/Materials",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth/Materials",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "parentPath": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth",
+          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "CloudsMotionCycle",
+          "parentPath": "Root/WeatherAtmosphere/Clouds",
+          "path": "Root/WeatherAtmosphere/Clouds/CloudsMotionCycle",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "CloudsMotion",
+          "parentPath": "Root/WeatherAtmosphere/Clouds",
+          "path": "Root/WeatherAtmosphere/Clouds/CloudsMotion",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Rain",
+          "parentPath": "Root/WeatherAtmosphere",
+          "path": "Root/WeatherAtmosphere/Rain",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [
+            {
+              "type": "ParticleComponent"
+            }
+          ],
+          "name": "RainFront",
+          "parentPath": "Root/WeatherAtmosphere/Rain",
+          "path": "Root/WeatherAtmosphere/Rain/RainFront",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              7,
+              -6.5
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [
+            {
+              "type": "ParticleComponent"
+            }
+          ],
+          "name": "RainBack",
+          "parentPath": "Root/WeatherAtmosphere/Rain",
+          "path": "Root/WeatherAtmosphere/Rain/RainBack",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              7,
+              5.5
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [
+            {
+              "type": "ParticleComponent"
+            }
+          ],
+          "name": "RainLeft",
+          "parentPath": "Root/WeatherAtmosphere/Rain",
+          "path": "Root/WeatherAtmosphere/Rain/RainLeft",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              -5,
+              7,
+              -1
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [
+            {
+              "type": "ParticleComponent"
+            }
+          ],
+          "name": "RainRight",
+          "parentPath": "Root/WeatherAtmosphere/Rain",
+          "path": "Root/WeatherAtmosphere/Rain/RainRight",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              5,
+              7,
+              -1
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "RainPlayback",
+          "parentPath": "Root/WeatherAtmosphere/Rain",
+          "path": "Root/WeatherAtmosphere/Rain/RainPlayback",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [
+            {
+              "type": "AudioFileResourceLinkComponent"
+            }
+          ],
+          "name": "RainLoopResource",
+          "parentPath": "Root/WeatherAtmosphere/Rain",
+          "path": "Root/WeatherAtmosphere/Rain/RainLoopResource",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [
+            {
+              "type": "AmbientAudioComponent"
+            },
+            {
+              "type": "AudioDefaultResourceComponent"
+            }
+          ],
+          "name": "RainAmbient",
+          "parentPath": "Root/WeatherAtmosphere/Rain",
+          "path": "Root/WeatherAtmosphere/Rain/RainAmbient",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Moon",
+          "parentPath": "Root/WeatherAtmosphere",
+          "path": "Root/WeatherAtmosphere/Moon",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "LunarBody",
+          "parentPath": "Root/WeatherAtmosphere/Moon",
+          "path": "Root/WeatherAtmosphere/Moon/LunarBody",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/LunarRegolith",
+                "type": "SHADER_GRAPH"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              25,
+              18,
+              25
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              4,
+              4,
+              4
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/WeatherAtmosphere/Moon/LunarBody",
+          "path": "Root/WeatherAtmosphere/Moon/LunarBody/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Moon/LunarBody/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Light",
+          "parentPath": "Root/WeatherAtmosphere",
+          "path": "Root/WeatherAtmosphere/Light",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [
+            {
+              "type": "DirectionalLightComponent"
+            }
+          ],
+          "light": {
+            "castsShadow": false,
+            "color": [
+              1,
+              0.949999988079071,
+              0.8600000143051147,
+              1
+            ],
+            "direction": [
+              0.4557524621486664,
+              -0.5104425549507141,
+              0.7292038202285767
+            ],
+            "intensity": 1200,
+            "intensityUnit": "lux",
+            "shadowAutoProjectionMaxDistance": 5,
+            "shadowDepthBias": 0.009999999776482582,
+            "shadowFaceCulling": "back",
+            "shadowFixedOrthographicHeight": 10,
+            "shadowFixedOrthographicWidth": 10,
+            "shadowFixedZFar": 10,
+            "shadowFixedZNear": 0.009999999776482582,
+            "shadowProjection": "auto",
+            "type": "DirectionalLight"
+          },
+          "name": "Daylight",
+          "parentPath": "Root/WeatherAtmosphere/Light",
+          "path": "Root/WeatherAtmosphere/Light/Daylight",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              -20,
+              24,
+              -32
+            ],
+            "rotation": [
+              0.693602442741394,
+              0.6192879676818848,
+              -5.370930367121218e-8,
+              -0.36796483397483826
+            ],
+            "scale": [
+              1,
+              1,
+              0.9999998807907104
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "sky",
+          "parentPath": "Root/WeatherAtmosphere",
+          "path": "Root/WeatherAtmosphere/sky",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "SkySphere",
+          "parentPath": "Root/WeatherAtmosphere/sky",
+          "path": "Root/WeatherAtmosphere/sky/SkySphere",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/WeatherSkyUnlit",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1000,
+              1000,
+              1000
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/WeatherAtmosphere/sky/SkySphere",
+          "path": "Root/WeatherAtmosphere/sky/SkySphere/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/sky/SkySphere/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Ground",
+          "parentPath": "Root/WeatherAtmosphere",
+          "path": "Root/WeatherAtmosphere/Ground",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "name": "HorizonGround",
+          "parentPath": "Root/WeatherAtmosphere/Ground",
+          "path": "Root/WeatherAtmosphere/Ground/HorizonGround",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Ground/HorizonGround/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              -0.02500000037252903,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              320,
+              0.25,
+              320
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "name": "DefaultMaterial",
+          "parentPath": "Root/WeatherAtmosphere/Ground/HorizonGround",
+          "path": "Root/WeatherAtmosphere/Ground/HorizonGround/DefaultMaterial",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Ground/HorizonGround/DefaultMaterial",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "Materials",
+          "parentPath": "Root",
+          "path": "Root/Materials",
+          "resources": {
+            "materials": []
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "SolarPhotosphere",
+          "parentPath": "Root/Materials",
+          "path": "Root/Materials/SolarPhotosphere",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/SolarPhotosphere",
+                "type": "SHADER_GRAPH"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "CloudBanks",
+          "parentPath": "Root/Materials",
+          "path": "Root/Materials/CloudBanks",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudBanks",
+                "type": "SHADER_GRAPH"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "LunarRegolith",
+          "parentPath": "Root/Materials",
+          "path": "Root/Materials/LunarRegolith",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/LunarRegolith",
+                "type": "SHADER_GRAPH"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "WeatherSkyUnlit",
+          "parentPath": "Root/Materials",
+          "path": "Root/Materials/WeatherSkyUnlit",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/WeatherSkyUnlit",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "CloudBanksDetailed",
+          "parentPath": "Root/Materials",
+          "path": "Root/Materials/CloudBanksDetailed",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudBanksDetailed",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "CloudVolumeSurface",
+          "parentPath": "Root/Materials",
+          "path": "Root/Materials/CloudVolumeSurface",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/CloudVolumeSurface",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "SolarSpherePBR",
+          "parentPath": "Root/Materials",
+          "path": "Root/Materials/SolarSpherePBR",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/SolarSpherePBR",
+                "type": "PHYSICALLY_BASED"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "name": "SolarCoronaUnlit",
+          "parentPath": "Root/Materials",
+          "path": "Root/Materials/SolarCoronaUnlit",
+          "resources": {
+            "materials": [
+              {
+                "path": "Scenes/WeatherAtmosphere/Root/Materials/SolarCoronaUnlit",
+                "type": "UNLIT"
+              }
+            ]
+          },
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "entityCount": 71,
+      "guid": "c32f2681-2eb5-45be-9a61-7e2e0a3da0d9",
+      "hierarchy": [
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "DefaultMaterial",
+                      "path": "Root/WeatherAtmosphere/Sun/SolarDisc/DefaultMaterial",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "name": "SolarDisc",
+                  "path": "Root/WeatherAtmosphere/Sun/SolarDisc",
+                  "transform": {
+                    "position": [
+                      -12,
+                      14,
+                      -28
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      8,
+                      8,
+                      8
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "DefaultMaterial",
+                      "path": "Root/WeatherAtmosphere/Sun/SolarCorona/DefaultMaterial",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "name": "SolarCorona",
+                  "path": "Root/WeatherAtmosphere/Sun/SolarCorona",
+                  "transform": {
+                    "position": [
+                      -12,
+                      14,
+                      -28.020000457763672
+                    ],
+                    "rotation": [
+                      0.8125824332237244,
+                      0.11229583621025085,
+                      -0.16679921746253967,
+                      0.5470626354217529
+                    ],
+                    "scale": [
+                      110,
+                      1,
+                      110
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "name": "Sun",
+              "path": "Root/WeatherAtmosphere/Sun",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [
+                        {
+                          "active": true,
+                          "children": [
+                            {
+                              "active": true,
+                              "children": [],
+                              "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "transform": {
+                                "position": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "rotation": [
+                                  0,
+                                  0,
+                                  0,
+                                  1
+                                ],
+                                "scale": [
+                                  1,
+                                  1,
+                                  1
+                                ]
+                              },
+                              "type": "Entity"
+                            }
+                          ],
+                          "name": "Materials",
+                          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank/Materials",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        },
+                        {
+                          "active": true,
+                          "children": [],
+                          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        }
+                      ],
+                      "name": "WestBank",
+                      "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank",
+                      "transform": {
+                        "position": [
+                          -9,
+                          10,
+                          -17
+                        ],
+                        "rotation": [
+                          0.5495250225067139,
+                          0.5495252013206482,
+                          0.44499680399894714,
+                          0.44499680399894714
+                        ],
+                        "scale": [
+                          6.753076553344727,
+                          19.239055633544922,
+                          17.499998092651367
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [
+                        {
+                          "active": true,
+                          "children": [
+                            {
+                              "active": true,
+                              "children": [],
+                              "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "transform": {
+                                "position": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "rotation": [
+                                  0,
+                                  0,
+                                  0,
+                                  1
+                                ],
+                                "scale": [
+                                  1,
+                                  1,
+                                  1
+                                ]
+                              },
+                              "type": "Entity"
+                            }
+                          ],
+                          "name": "Materials",
+                          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank/Materials",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        },
+                        {
+                          "active": true,
+                          "children": [],
+                          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        }
+                      ],
+                      "name": "EastBank",
+                      "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank",
+                      "transform": {
+                        "position": [
+                          9,
+                          11,
+                          -20
+                        ],
+                        "rotation": [
+                          0.4353383779525757,
+                          0.4353383779525757,
+                          0.5572077035903931,
+                          0.5572077631950378
+                        ],
+                        "scale": [
+                          6.753076553344727,
+                          21.643936157226562,
+                          20
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [
+                        {
+                          "active": true,
+                          "children": [
+                            {
+                              "active": true,
+                              "children": [],
+                              "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "transform": {
+                                "position": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "rotation": [
+                                  0,
+                                  0,
+                                  0,
+                                  1
+                                ],
+                                "scale": [
+                                  1,
+                                  1,
+                                  1
+                                ]
+                              },
+                              "type": "Entity"
+                            }
+                          ],
+                          "name": "Materials",
+                          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank/Materials",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        },
+                        {
+                          "active": true,
+                          "children": [],
+                          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        }
+                      ],
+                      "name": "NorthBank",
+                      "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank",
+                      "transform": {
+                        "position": [
+                          0,
+                          15,
+                          -28
+                        ],
+                        "rotation": [
+                          0.5213338136672974,
+                          0.5213337540626526,
+                          0.4777144193649292,
+                          0.4777144193649292
+                        ],
+                        "scale": [
+                          6.753076553344727,
+                          19.239057540893555,
+                          30
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [
+                        {
+                          "active": true,
+                          "children": [
+                            {
+                              "active": true,
+                              "children": [],
+                              "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "transform": {
+                                "position": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "rotation": [
+                                  0,
+                                  0,
+                                  0,
+                                  1
+                                ],
+                                "scale": [
+                                  1,
+                                  1,
+                                  1
+                                ]
+                              },
+                              "type": "Entity"
+                            }
+                          ],
+                          "name": "Materials",
+                          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank/Materials",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        },
+                        {
+                          "active": true,
+                          "children": [],
+                          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        }
+                      ],
+                      "name": "SouthBank",
+                      "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank",
+                      "transform": {
+                        "position": [
+                          0,
+                          13,
+                          18
+                        ],
+                        "rotation": [
+                          0.4639037549495697,
+                          0.4639037549495697,
+                          0.5336602330207825,
+                          0.533660352230072
+                        ],
+                        "scale": [
+                          6.753076553344727,
+                          21.643936157226562,
+                          27.5
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "name": "BaseCoverage",
+                  "path": "Root/WeatherAtmosphere/Clouds/BaseCoverage",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [
+                        {
+                          "active": true,
+                          "children": [
+                            {
+                              "active": true,
+                              "children": [],
+                              "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "transform": {
+                                "position": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "rotation": [
+                                  0,
+                                  0,
+                                  0,
+                                  1
+                                ],
+                                "scale": [
+                                  1,
+                                  1,
+                                  1
+                                ]
+                              },
+                              "type": "Entity"
+                            }
+                          ],
+                          "name": "Materials",
+                          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest/Materials",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        },
+                        {
+                          "active": true,
+                          "children": [],
+                          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        }
+                      ],
+                      "name": "HighWest",
+                      "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest",
+                      "transform": {
+                        "position": [
+                          -22,
+                          15,
+                          -6
+                        ],
+                        "rotation": [
+                          0.5609855055809021,
+                          0.5609855651855469,
+                          0.4304591417312622,
+                          0.43045949935913086
+                        ],
+                        "scale": [
+                          8.103692054748535,
+                          28.858583450317383,
+                          22.5
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [
+                        {
+                          "active": true,
+                          "children": [
+                            {
+                              "active": true,
+                              "children": [],
+                              "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "transform": {
+                                "position": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "rotation": [
+                                  0,
+                                  0,
+                                  0,
+                                  1
+                                ],
+                                "scale": [
+                                  1,
+                                  1,
+                                  1
+                                ]
+                              },
+                              "type": "Entity"
+                            }
+                          ],
+                          "name": "Materials",
+                          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast/Materials",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        },
+                        {
+                          "active": true,
+                          "children": [],
+                          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        }
+                      ],
+                      "name": "HighEast",
+                      "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast",
+                      "transform": {
+                        "position": [
+                          22,
+                          17,
+                          -8
+                        ],
+                        "rotation": [
+                          0.4449966549873352,
+                          0.44499677419662476,
+                          0.5495252013206482,
+                          0.5495252013206482
+                        ],
+                        "scale": [
+                          8.103692054748535,
+                          28.858583450317383,
+                          22.5
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [
+                        {
+                          "active": true,
+                          "children": [
+                            {
+                              "active": true,
+                              "children": [],
+                              "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "transform": {
+                                "position": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "rotation": [
+                                  0,
+                                  0,
+                                  0,
+                                  1
+                                ],
+                                "scale": [
+                                  1,
+                                  1,
+                                  1
+                                ]
+                              },
+                              "type": "Entity"
+                            }
+                          ],
+                          "name": "Materials",
+                          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth/Materials",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        },
+                        {
+                          "active": true,
+                          "children": [],
+                          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        }
+                      ],
+                      "name": "HighNorth",
+                      "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth",
+                      "transform": {
+                        "position": [
+                          0,
+                          20,
+                          -18
+                        ],
+                        "rotation": [
+                          0.5295916795730591,
+                          0.5295916199684143,
+                          0.46854329109191895,
+                          0.4685429632663727
+                        ],
+                        "scale": [
+                          8.103692054748535,
+                          28.858583450317383,
+                          25
+                        ]
+                      },
+                      "type": "Entity"
+                    },
+                    {
+                      "active": true,
+                      "children": [
+                        {
+                          "active": true,
+                          "children": [
+                            {
+                              "active": true,
+                              "children": [],
+                              "name": "tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                              "transform": {
+                                "position": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "rotation": [
+                                  0,
+                                  0,
+                                  0,
+                                  1
+                                ],
+                                "scale": [
+                                  1,
+                                  1,
+                                  1
+                                ]
+                              },
+                              "type": "Entity"
+                            }
+                          ],
+                          "name": "Materials",
+                          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth/Materials",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        },
+                        {
+                          "active": true,
+                          "children": [],
+                          "name": "tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth/tripo_mesh_9a699b84_9878_43dc_8d73_a98eb6fd9fe4",
+                          "transform": {
+                            "position": [
+                              0,
+                              0,
+                              0
+                            ],
+                            "rotation": [
+                              0,
+                              0,
+                              0,
+                              1
+                            ],
+                            "scale": [
+                              1,
+                              1,
+                              1
+                            ]
+                          },
+                          "type": "Entity"
+                        }
+                      ],
+                      "name": "HighSouth",
+                      "path": "Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth",
+                      "transform": {
+                        "position": [
+                          0,
+                          20,
+                          16
+                        ],
+                        "rotation": [
+                          0.4777143895626068,
+                          0.4777143895626068,
+                          0.5213338136672974,
+                          0.5213338732719421
+                        ],
+                        "scale": [
+                          8.103692054748535,
+                          28.858583450317383,
+                          25
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "name": "StormCoverage",
+                  "path": "Root/WeatherAtmosphere/Clouds/StormCoverage",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "CloudsMotionCycle",
+                  "path": "Root/WeatherAtmosphere/Clouds/CloudsMotionCycle",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "CloudsMotion",
+                  "path": "Root/WeatherAtmosphere/Clouds/CloudsMotion",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "name": "Clouds",
+              "path": "Root/WeatherAtmosphere/Clouds",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "RainFront",
+                  "path": "Root/WeatherAtmosphere/Rain/RainFront",
+                  "transform": {
+                    "position": [
+                      0,
+                      7,
+                      -6.5
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "RainBack",
+                  "path": "Root/WeatherAtmosphere/Rain/RainBack",
+                  "transform": {
+                    "position": [
+                      0,
+                      7,
+                      5.5
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "RainLeft",
+                  "path": "Root/WeatherAtmosphere/Rain/RainLeft",
+                  "transform": {
+                    "position": [
+                      -5,
+                      7,
+                      -1
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "RainRight",
+                  "path": "Root/WeatherAtmosphere/Rain/RainRight",
+                  "transform": {
+                    "position": [
+                      5,
+                      7,
+                      -1
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "RainPlayback",
+                  "path": "Root/WeatherAtmosphere/Rain/RainPlayback",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "RainLoopResource",
+                  "path": "Root/WeatherAtmosphere/Rain/RainLoopResource",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "RainAmbient",
+                  "path": "Root/WeatherAtmosphere/Rain/RainAmbient",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "name": "Rain",
+              "path": "Root/WeatherAtmosphere/Rain",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "DefaultMaterial",
+                      "path": "Root/WeatherAtmosphere/Moon/LunarBody/DefaultMaterial",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "name": "LunarBody",
+                  "path": "Root/WeatherAtmosphere/Moon/LunarBody",
+                  "transform": {
+                    "position": [
+                      25,
+                      18,
+                      25
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      4,
+                      4,
+                      4
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "name": "Moon",
+              "path": "Root/WeatherAtmosphere/Moon",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "name": "Daylight",
+                  "path": "Root/WeatherAtmosphere/Light/Daylight",
+                  "transform": {
+                    "position": [
+                      -20,
+                      24,
+                      -32
+                    ],
+                    "rotation": [
+                      0.693602442741394,
+                      0.6192879676818848,
+                      -5.370930367121218e-8,
+                      -0.36796483397483826
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      0.9999998807907104
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "name": "Light",
+              "path": "Root/WeatherAtmosphere/Light",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [
+                    {
+                      "active": true,
+                      "children": [],
+                      "name": "DefaultMaterial",
+                      "path": "Root/WeatherAtmosphere/sky/SkySphere/DefaultMaterial",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "name": "SkySphere",
+                  "path": "Root/WeatherAtmosphere/sky/SkySphere",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1000,
+                      1000,
+                      1000
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "name": "sky",
+              "path": "Root/WeatherAtmosphere/sky",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": false,
+                  "children": [
+                    {
+                      "active": false,
+                      "children": [],
+                      "name": "DefaultMaterial",
+                      "path": "Root/WeatherAtmosphere/Ground/HorizonGround/DefaultMaterial",
+                      "transform": {
+                        "position": [
+                          0,
+                          0,
+                          0
+                        ],
+                        "rotation": [
+                          0,
+                          0,
+                          0,
+                          1
+                        ],
+                        "scale": [
+                          1,
+                          1,
+                          1
+                        ]
+                      },
+                      "type": "Entity"
+                    }
+                  ],
+                  "name": "HorizonGround",
+                  "path": "Root/WeatherAtmosphere/Ground/HorizonGround",
+                  "transform": {
+                    "position": [
+                      0,
+                      -0.02500000037252903,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      320,
+                      0.25,
+                      320
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "name": "Ground",
+              "path": "Root/WeatherAtmosphere/Ground",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "WeatherAtmosphere",
+          "path": "Root/WeatherAtmosphere",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [],
+              "name": "SolarPhotosphere",
+              "path": "Root/Materials/SolarPhotosphere",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [],
+              "name": "CloudBanks",
+              "path": "Root/Materials/CloudBanks",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [],
+              "name": "LunarRegolith",
+              "path": "Root/Materials/LunarRegolith",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [],
+              "name": "WeatherSkyUnlit",
+              "path": "Root/Materials/WeatherSkyUnlit",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [],
+              "name": "CloudBanksDetailed",
+              "path": "Root/Materials/CloudBanksDetailed",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [],
+              "name": "CloudVolumeSurface",
+              "path": "Root/Materials/CloudVolumeSurface",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [],
+              "name": "SolarSpherePBR",
+              "path": "Root/Materials/SolarSpherePBR",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [],
+              "name": "SolarCoronaUnlit",
+              "path": "Root/Materials/SolarCoronaUnlit",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "name": "Materials",
+          "path": "Root/Materials",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "id": "scene:weatheratmosphere:2a83b80862cb5917",
+      "materialParameters": {
+        "Scenes/WeatherAtmosphere/Root/Materials/CloudBanks": {
+          "metallic": 0,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/Materials/CloudBanksDetailed": {
+          "baseColor": [
+            1.0000015497207642,
+            1,
+            0.9999982714653015
+          ],
+          "opacity": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/Materials/CloudVolumeSurface": {
+          "baseColor": [
+            1.000001072883606,
+            1,
+            0.9999988079071045
+          ],
+          "opacity": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/Materials/LunarRegolith": {
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/Materials/SolarCoronaUnlit": {
+          "baseColor": [
+            1,
+            0.9300000071525574,
+            0.7599999904632568
+          ],
+          "opacity": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/Materials/SolarPhotosphere": {
+          "baseColor": [
+            0.019999999552965164,
+            0.014999999664723873,
+            0.009999999776482582
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/Materials/SolarSpherePBR": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/Materials/WeatherSkyUnlit": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "opacity": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/BaseCoverage/EastBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 1,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/BaseCoverage/NorthBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 1,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/BaseCoverage/SouthBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 1,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/BaseCoverage/WestBank/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 1,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/StormCoverage/HighEast/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 1,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/StormCoverage/HighNorth/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 1,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/StormCoverage/HighSouth/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 1,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Clouds/StormCoverage/HighWest/Materials/tripo_material_9a699b84_9878_43dc_8d73_a98eb6fd9fe4": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 1,
+          "opacity": 1,
+          "roughness": 1
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Ground/HorizonGround/DefaultMaterial": {
+          "baseColor": [
+            0.3200127184391022,
+            0.3999966084957123,
+            0.4299982786178589
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Moon/LunarBody/DefaultMaterial": {
+          "baseColor": [
+            0.8000156879425049,
+            0.8399965167045593,
+            0.919995903968811
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Sun/SolarCorona/DefaultMaterial": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/Sun/SolarDisc/DefaultMaterial": {
+          "baseColor": [
+            0.9999836683273315,
+            0.9400075674057007,
+            0.7599949836730957
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        },
+        "Scenes/WeatherAtmosphere/Root/WeatherAtmosphere/sky/SkySphere/DefaultMaterial": {
+          "baseColor": [
+            1,
+            1,
+            1
+          ],
+          "metallic": 0,
+          "opacity": 1,
+          "roughness": 0.5
+        }
+      },
+      "name": "WeatherAtmosphere",
+      "rootCount": 2,
+      "sourcePath": "Sources/Scenes/WeatherAtmosphere.usda",
+      "warnings": [],
+      "runtimeSceneKey": "Scenes/WeatherAtmosphere"
+    }
+  ],
+  "schemaVersion": "0.1",
+  "scope": "bundle_scenes",
+  "source": "pack_editor_bundle",
+  "sourceTool": "export_bundle_scene_manifest",
+  "warnings": [],
+  "runtimeSceneRoot": "Sources"
+}
